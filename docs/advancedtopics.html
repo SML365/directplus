@@ -365,14 +365,15 @@
                 <span class="White" id="ListMath">List Math: </span>
                 <div class="Break"></div>
 
-                <div class="Explanation">Direct+ supports math operations on lists through the built in add/sub/mul/div/mod/sqrt/random commands, which also work with numbers.</div>
+                <div class="Explanation">Direct+ supports math operations on lists through the built in add/sub/mul/div/mod/sqrt/random/sin/cos commands, which also work with numbers.</div>
                 <div class="WideBreak"></div>
 
-                <div class="Explanation">There are four cases to remember when using list math: </div>
+                <div class="Explanation">There are five cases to remember when using list math: </div>
                 <div class="Explanation">1. If both inputs are numbers, the output is a number.</div>
                 <div class="Explanation">2. If both inputs are lists, the output is a list. Each item in the output list is the result of the operation being performed on the corresponding items in the input lists. If the lists are different lengths, then a <a href="errorguide.html" class="LinkErrorGuide">Lists are Different Lengths</a> error will occur.</div>
                 <div class="Explanation">3. If one input is a list and the other is a number, the output is a list. The input number is applied to each item in the list.</div>
-                <div class="Explanation">4. If there's just one input parameter and the input is a list, then the output is a list. The input list is used as the singular input. Note that this only works for commands that only have one parameter.</div>
+                <div class="Explanation">4. If there's just one input parameter and the input is a list, then the output is a list. The input list is used as the singular input. Note that this only works for commands that only have one parameter, like sqrt, round, sin, etc.</div>
+                <div class="Explanation">5. Nested lists are not supported in list math. <a href="errorguide.html" class="LinkErrorGuide">Can't Use Nested Lists in Math</a> error will occur if you do operations on nested lists.</div>
                 <div class="WideBreak"></div>
 
                 <div class="Explanation">Examples: </div>
