@@ -17,6 +17,7 @@
 
                 <pre class="Gray">
 e = experimental, s = speed/stability, n = new version
+12/20/2026: Sorry for the long hiatus! Updated paste() into paste() and input(), and added targeted line updates to paste() and color(). 
 11/29/2026: Fixed the editor breaking after 450 lines of code, and optimized it to handle 20KB files and larger. (v4.46s) 
 11/28/2026: Added nested list support! (v4.45e)
 11/27/2026: Slightly sped up the editor (It can now comfortably edit >10KB files in TurboWarp). (v4.44s)
@@ -213,52 +214,6 @@ Fixed/Improved: Variables, Text editor efficiency
 8/15/2026: Portable Released! [v1.00] (v4.17s)
                 </pre>
 
-                <h1>FEATURE STABILITY</h1>
-                <pre class="Gray">
-Key:
-- In Development: Frequent and large breaking changes. Best not to make full programs using this feature.
-- Stable: Smaller and less frequent changes that are more stability focused. Users are encouraged to start making larger programs and sending feedback and bug reports (check the bottom of the documentation homepage for links or visit https://github.com/sml365/directplus/issues)!
-- Frozen: Almost no changes, and all changes are for stability. These features have been tested vigorously and are about as stable as software from a single dev can get.
-
-Interpreter Architecture:
-- Command dispatch: Frozen
-- Basic internal layout: Stable
-- Basic parsing system (Line-by-line): Frozen
-- Arrow Assignment parsing: Frozen
-- Namespacing: Frozen
-- Multi-file: Stable
-- Syntax table: Stable
-- Error system: Stable
-
-Commands (Not Including their internal implementations):
-- Paste: Frozen
-- Add/Sub/Mul/Div/Random/Mod/Sqrt/Sin/Cos: Frozen
-- Concat/Letter/Length/Contains/Slice: Frozen
-- Enter/Delete/Replace/Item/Numof: Frozen
-- If/Loop/Turbo: Stable
-- Run: Frozen (Multi-file run: Stable)
-- Scope/Gscope/Ginit: Stable
-- Clear/Exit: Stable
-- Use: Stable
-- Wait/Type/Exists: Frozen
-
-Language Features:
-- Variables (Single and Double dereferencing): Stable
-- Comments: Frozen
-- GUI System: In Development
-- Run System: Stable
-- Lists: Stable
-
-Editor:
-- Dynamic error reports: Stable
-- Highlighting: Frozen
-- UI features: Stable
-
-Other:
-- Developer happiness: Stable
-
-Please note that I'll try to update these as often as possible, but I may forget sometimes!
-                </pre>
                 <h1>PERFORMANCE</h1>
                 <pre class="Gray">
 - Built in Scratch using 9,000+ blocks

@@ -58,13 +58,13 @@
                 <div class="Break"></div>
                 <div class="CodeBlock">
                     <div>
-                        <span class="Keyword">paste</span><span class="Argument">(text</span><span class="String">"hello world!<span class="String">"</span><span class="Argument">)</span>
+                        <span class="Keyword">paste</span><span class="Argument">(</span><span class="String">"hello world!<span class="String">"</span><span class="Argument">)</span>
                     </div>
                     <div>
                         <span class="Terminator">;</span>
                     </div>
                     <div>
-                        <span class="Keyword">paste</span><span class="Argument">(text</span><span class="String">"this will not run!"</span><span class="Argument">)</span>
+                        <span class="Keyword">paste</span><span class="Argument">(</span><span class="String">"this will not run!"</span><span class="Argument">)</span>
                     </div>
                 </div>
 
@@ -93,27 +93,21 @@
                 <div class="Break"></div>
 
                 <div class="CodeBlock">
-                    <span class="Keyword">paste</span><span class="Argument">(mode)</span></span>
+                    <span class="Keyword">paste</span><span class="Argument">(</span><span class="Explanation">{any}</span><span class="Argument">, optional_line_number)</span>
                 </div>
-                <div class="Explanation"> Interacts with the console. Different modes serve different purposes, as shown below: </div> 
+                <div class="Explanation"> Prints {any} onto the console. If you specify a line number, it will update that console's line with the new text. 0 is the current line number, 1 is the one before that, etc. An empty paste() prints a newline.</div> 
                 <div class="WideBreak"></div>
 
                 <div class="CodeBlock">
-                    <span class="Keyword">paste</span><span class="Argument">(text</span><span class="String">"</span><span class="Explanation">{str}</span><span class="String">"</span><span class="Argument">)</span>
-                </div>
-                <div class="Explanation"> Prints {str} onto the console.</div> 
-                <div class="WideBreak"></div>
-
-                <div class="CodeBlock">
-                    <span class="Keyword">paste</span><span class="Argument">(input</span><span class="String">"</span><span class="Explanation">{str}</span><span class="String">"</span><span class="Arrow"> => </span><span class="Argument">destination)</span>
+                    <span class="Keyword">input()</span><span class="Argument">(</span><span class="String">"</span><span class="Explanation">{str}</span><span class="String">"</span><span class="Arrow"> => </span><span class="Argument">destination)</span>
                 </div>
                 <div class="Explanation">Prompts the user with {str} and stores the response.</div> 
                 <div class="WideBreak"></div>
 
                 <div class="CodeBlock">
-                    <span class="Keyword">color</span><span class="Argument">(</span><span class="Explanation">{num}</span><span class="Argument">, </span><span class="Explanation">{num}</span><span class="Argument">, <span class="Explanation">{num}</span></span><span class="Argument">)</span>
+                    <span class="Keyword">color</span><span class="Argument">(</span><span class="Explanation">{num}</span><span class="Argument">, </span><span class="Explanation">{num}</span><span class="Argument">, <span class="Explanation">{num}</span></span><span class="Argument">, optional_line_num)</span>
                 </div>
-                <div class="Explanation"> Changes the color to hue (0-200), brightness (0 = black, 100 = white), and grayscale mode (0/1) respectively. The color will apply to the text until it is changed again. Use 0, 100, 0 to revert back to the standard text.</div> 
+                <div class="Explanation"> Changes the color to hue (0-200), brightness (0 = black, 100 = white), and grayscale mode (0/1) respectively. The color will apply to the text until it is changed again. Use color() with no arguments to revert back to the standard text color. Can also update individual lines if you specify a line number, the same way as paste()</div> 
                 <div class="WideBreak"></div>
 
                 <span class="White" id="Variables">Variables: </span>
@@ -363,7 +357,7 @@
                     <div class="Break"></div>
                     <span class="Operator">&gt;&gt;</span>
                 </div>
-                <div class="Explanation">Runs the code inside without yielding control to the scheduler until the block is complete. Running multiple commands in turbo() typically takes as long as running one command without turbo(). Any waiting blocks (Like paste(input"..."), wait(), etc.) that rely on pausing execution or long scripts in turbo() can cause the interpreter to stall or freeze since nothing is updated until the block is complete. Please note that any error line numbers will point to the end of the turbo() block since it runs without refreshing.</div>
+                <div class="Explanation">Runs the code inside without yielding control to the scheduler until the block is complete. Running multiple commands in turbo() typically takes as long as running one command without turbo(). Any waiting blocks (Like input(), wait(), etc.) that rely on pausing execution or long scripts in turbo() can cause the interpreter to stall or freeze since nothing is updated until the block is complete. Please note that any error line numbers will point to the end of the turbo() block since it runs without refreshing.</div>
                 <div class="WideBreak"></div>
 
                 <div class="CodeBlock">
