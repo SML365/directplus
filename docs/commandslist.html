@@ -99,15 +99,21 @@
                 <div class="WideBreak"></div>
 
                 <div class="CodeBlock">
-                    <span class="Keyword">input()</span><span class="Argument">(</span><span class="String">"</span><span class="Explanation">{str}</span><span class="String">"</span><span class="Arrow"> => </span><span class="Argument">destination)</span>
+                    <span class="Keyword">input</span><span class="Argument">(<span class="String">"</span><span class="Explanation">{str}</span><span class="String">"</span>, optional_line_number<span class="Arrow"> => </span>destination)</span>
                 </div>
-                <div class="Explanation">Prompts the user with {str} and stores the response.</div> 
+                <div class="Explanation">Prompts the user with {str} and stores the response. Can also update individual line numbers, like paste().</div> 
                 <div class="WideBreak"></div>
 
                 <div class="CodeBlock">
-                    <span class="Keyword">color</span><span class="Argument">(</span><span class="Explanation">{num}</span><span class="Argument">, </span><span class="Explanation">{num}</span><span class="Argument">, <span class="Explanation">{num}</span></span><span class="Argument">, optional_line_num)</span>
+                    <span class="Keyword">color</span><span class="Argument">(</span><span class="Explanation">{num}</span><span class="Argument">, </span><span class="Explanation">{num}</span><span class="Argument">, <span class="Explanation">{num}</span></span><span class="Argument">, optional_line_number)</span>
                 </div>
-                <div class="Explanation"> Changes the color to hue (0-200), brightness (0 = black, 100 = white), and grayscale mode (0/1) respectively. The color will apply to the text until it is changed again. Use color() with no arguments to revert back to the standard text color. Can also update individual lines if you specify a line number, the same way as paste()</div> 
+                <div class="Explanation"> Changes the color to hue (0-200), brightness (0 = black, 100 = white), and grayscale mode (0/1) respectively. The color will apply to the text until it is changed again. Use color() with no arguments to revert back to the standard text color. Can also update individual lines if you specify a line number, the same way as paste().</div> 
+                <div class="WideBreak"></div>
+
+                <div class="CodeBlock">
+                    <span class="Keyword">bgcolor</span><span class="Argument">(</span><span class="Explanation">{num}</span><span class="Argument">, </span><span class="Explanation">{num}</span><span class="Argument">, <span class="Explanation">{num}</span></span><span class="Argument">, optional_line_num)</span>
+                </div>
+                <div class="Explanation"> Changes the background color of the text line to the specified color value. The color will apply to the text until it is changed again. Use bgcolor() with no arguments to revert back to the standard background color. Can also update individual lines if you specify a line number, the same way as paste().</div> 
                 <div class="WideBreak"></div>
 
                 <span class="White" id="Variables">Variables: </span>
