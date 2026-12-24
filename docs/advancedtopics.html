@@ -260,7 +260,7 @@
                 </div>
                 <div class="WideBreak"></div>
 
-                <div class="Explanation">You can see that while the unparameterized version is more clear and explicit, it does have some issues that are fixed by the parameterized version. For example, the fact that the variables are not namespaced is less safe since variable names may conflict, and they're not auto-deleted.</div>
+                <div class="Explanation">You can see that while the unparameterized version is more clear and explicit, it does have some issues that are fixed by the parameterized version. For example, the fact that the variables are not namespaced is less safe since variable names may conflict, and they're not auto-deleted. Also remember to include a termination statement after your main code, so the interpreter doesn't fall into a function accidentally.</div>
                 <div class="WideBreak"></div>
 
                 <span class="White" id="Modules">Multiple Files, Variable Sharing, and Cross-file Functions:</span>
@@ -801,7 +801,7 @@
                 </div>
                 <div class="WideBreak"></div>
 
-                <div class="Explanation">The window namespace is automatically created upon running ginit(). It contains information such as the current active page, the mouse X and Y information relative to the window, its position, size, and more, which is covered below. </div>
+                <div class="Explanation">The data namespace is automatically created upon running ginit(). It contains information such as the current active page, the mouse X and Y information relative to the window, its position, size, and more, which is covered below. </div>
                 <div class="WideBreak"></div>
 
                 <div class="Explanation">Interactivity:  </div>
@@ -829,37 +829,41 @@
                 <div class="Explanation">Any attribute of any element can be updated, as long as an expected value is given. All elements have a 'visible' variable, set to true by default, and can be changed to show or hide the element. Bboxes and buttons are disabled when hidden. The variable can be referenced as @path_to_element:visible.</div>
                 <div class="WideBreak"></div>
 
-                <div class="Explanation">Window Namespace:  </div>
+                <div class="Explanation">Data Namespace:  </div>
                 <div class="Break"></div>
 
-                <div class="Explanation">The window namespace includes variables about the window's information, which is useful for interactivity, such as when needing to dynamically center something. These are the variables the window namespace has: </div>
+                <div class="Explanation">The data namespace includes variables about the window's information, which is useful for interactivity, such as when needing to dynamically center something. These are the variables the data namespace has: </div>
                 <div class="Break"></div>
 
                 <div class="CodeBlock">
                     <div>
-                        <span class="Variable">@window:x</span><span class="Explanation">&ensp;$ The X position of the window, in Scratch coordinates.</span>
+                        <span class="Variable">@base_namespace:data:x</span><span class="Explanation">&ensp;$ The X position of the window, in Scratch coordinates.</span>
                     </div>
                     <div>
+                        <span class="Variable">@base_namespace:data:y</span><span class="Explanation">&ensp;$ The Y position of the window, in Scratch coordinates.</span>
                         <span class="Variable">@window:y</span><span class="Explanation">&ensp;$ The Y position of the window, in Scratch coordinates.</span>
                     </div>
                     <div>
-                        <span class="Variable">@window:width</span><span class="Explanation">&ensp;$ The width of the window.</span>
+                        <span class="Variable">@base_namespace:data:width</span><span class="Explanation">&ensp;$ The width of the window.</span>
                     </div>
                     <div>
-                        <span class="Variable">@window:height</span><span class="Explanation">&ensp;$ The height of the window.</span>
+                        <span class="Variable">@base_namespace:data:height</span><span class="Explanation">&ensp;$ The height of the window.</span>
                     </div>
                     <div>
-                        <span class="Variable">@window:mx</span><span class="Explanation">&ensp;$ The mouse X position in the window. 0 is left edge. mx++ goes right, standard to GUI element positioning.</span>
+                        <span class="Variable">@base_namespace:data:mx</span><span class="Explanation">&ensp;$ The mouse X position in the window. 0 is left edge. mx++ goes right, standard to GUI element positioning.</span>
                     </div>
                     <div>
-                        <span class="Variable">@window:my</span><span class="Explanation">&ensp;$ The mouse Y position in the window. 0 is top edge. my++ goes up, standard to GUI element positioning.</span>
+                        <span class="Variable">@base_namespace:data:my</span><span class="Explanation">&ensp;$ The mouse Y position in the window. 0 is top edge. my++ goes up, standard to GUI element positioning.</span>
                     </div>
                     <div>
-                        <span class="Variable">@window:md</span><span class="Explanation">&ensp;$ Returns true if the mouse is held down, false if not.</span>
+                        <span class="Variable">@base_namespace:data:md</span><span class="Explanation">&ensp;$ Returns true if the mouse is held down, false if not.</span>
                     </div>
                     <div>
-                        <span class="Variable">@window:page</span><span class="Explanation">&ensp;$ The ID of the current page being rendered. Can be changed to switch pages.</span>
+                        <span class="Variable">@base_namespace:data:page</span><span class="Explanation">&ensp;$ The ID of the current page being rendered. Can be changed to switch pages.</span>
                     </div>
+                    </div>
+                        <span class="Explanation">$ remember to replace 'base_namespace' with the actual base namespace of your project (the name of your first gscope block).</span>
+                    <div>
                 </div>
                 <div class="WideBreak"></div>
 
