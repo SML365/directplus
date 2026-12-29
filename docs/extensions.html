@@ -146,9 +146,9 @@
                     <div class="WideBreak"></div>
 
                     <div class="CodeBlock">
-                        <span class="Keyword">run</span><span class="Argument">(<span class="Label">/__stringutils:tokenize</span>[str, {list, of, character, groups}, characters_to_ignore]<span class="Arrow"> => </span>destination)</span>
+                        <span class="Keyword">run</span><span class="Argument">(<span class="Label">/__stringutils:tokenize</span>[str, quote_delim, delim]<span class="Arrow"> => </span>destination)</span>
                     </div>
-                    <div class="Explanation">Tokenizes the input string based on the list of character groups and the character ignore list. Example: running tokenize on ["hello123wor:ld5", {"abcdefg...xyz", "1234567890"}, ":"] will result in a output list of {"hello", "123", "world", "5"}.</div>
+                    <div class="Explanation">Works almost exactly like separate(), but also respects quoted substrings.</div>
                     <div class="WideBreak"></div>
 
                     <span class="White" id="Disk">GUIUtils: </span>
